@@ -1,0 +1,93 @@
+<html>
+
+    <head>
+        <title>Votação</title>
+        <link rel="icon" href="Imagem/favicon.ico" sizes="32x32">
+        <link rel="stylesheet" href="index.css">
+    </head>
+
+    <body>
+        <div id="menu">
+            <ul>
+                <img src="Imagem/Menu.jpg" class="imgMenu">
+                <li><a href="index.html">Tela Inicial</a></li>
+                <li><a href="Simone.html">Simone</a></li>
+                <li><a href="Tania.html">Tânia</a></li>
+                <li><a href="Priscila.html">Priscila</a></li>
+                <li><a href="#votacao">VOTE AQUI</a></li>
+                <li><a href="Votos.php">Votos</a></li>
+            </ul>
+        </div>
+
+        <div class="formulario">
+        <h1>Votação</h1>
+        <p>Agora que você soube mais sobre essas professoras incríveis, faça o <a href="#cadastro">cadastro</a> para conseguir votar na sua professora favorita.</p>
+        
+        <form action="cadastrar.php" method="post">
+
+            <h2><a name="cadastro">Cadastro de dados</a></h2>
+
+		<label for ="nome">Nome:</label><br>
+		<input type="text" id="nome" name = "nome" minlength="3" required placeholder="Minimo de 3 caracteres" required>
+
+		<br><br>
+		<label for ="idade">Idade:</label><br>
+		<input type="number" id="idade" name="idade" size="3">
+
+        <br><br>
+		<label for = "sexo">Gênero:</label><br>
+		Feminino<input type="radio" id="sexo" name="sexo">
+		Masculino<input type="radio" id="sexo" name="sexo">
+        Prefiro Não Informar<input type="radio" id="sexo" name="sexo">
+
+        <br><br>
+		<label for ="email">Email:</label><br>
+		<input type="email" id="email" name="email" >
+
+
+        <br><br>
+		<fieldset>
+
+        <a name="votacao"><h2>Votação</h2></a>
+
+           <label>Professora Favorita:<br></label>
+		<select id="voto" name="voto" required>
+			<option></option>
+			<option>Priscila</option>
+			<option selected>Simone</option>
+			<option>Tânia</option>
+		</select>
+
+
+
+        <br><br>
+		<label for="comentario">Escreva uma cartinha (com elogios) para ela:<br></label>
+		<textarea id="comentario" name="comentario" cols="50" rows="10" maxlength="200"></textarea>
+
+        </fieldset>
+
+        <br>
+		<input type="button" value="Votar" >
+        <!--onclick="alert('Parabéns! Você votou na sua professora favorita!!!');"-->
+        
+        </form>
+
+        <details>
+           <summary><b>Resultados até o momento:<br></summary>
+            <br>
+            <ul>
+            <li>Simone</li>
+            <progress value="90" max="100" >90 %</progress>
+            <li>Tânia</li>
+            <progress value="90" max="100" >90 %</progress>
+            <li>Priscila</li>
+            <progress value="90" max="100" >90 %</progress>
+            </ul>
+         </details>
+         </div>
+         <footer>
+            <p>© 2025 Professoras de DS - Cotil/Unicamp</p>
+        </footer> 
+    </body>
+</html>
+

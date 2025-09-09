@@ -53,7 +53,7 @@
     }
   ?>
 
-  <p><a href="Cadastro.html">Voltar ao formulário</a></p>
+  <h1><a href="Cadastro.html">Voltar ao formulário</a></h1>
 
   <hr>
   <footer>
